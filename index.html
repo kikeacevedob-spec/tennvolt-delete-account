@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"
+        <title>Delete account - TennVolt</title>
+
+       <style>
+          body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            max-width: 700px;
+            margin: auto;
+          }
+
+          h1 {
+            margin-top: 20px;
+          }
+
+          .lang {
+            display: none;
+          }
+
+          .active {
+            display: block;
+          }
+
+          .buttons {
+            margin-top: 20px;
+          }
+          
+          button {
+            margin-right: 10px;
+            padding: 8px 12px;
+            cursor: pointer;
+            border: 1px solid #ccc;
+            background-color: #f5f5f5;
+            border-radius: 5px;
+          }
+
+          button:hover {
+            background-color: #e0e0e0;
+          }
+
+          hr {
+            margin: 20px 0;
+          }
+        </style>
+    </head>
+
+    <body>
+        <div class="buttons">
+            <strong>Select Language / Seleccionar idioma:</strong><br><br>
+            <button onclick="setLanguage('en')">English</button>
+            <button onclick="setLanguage('es')">Español</button>
+        </div>
+
+        <hr>
+
+        <div id="en" style="display:block;">
+          <h1> Delete Account - TennVolt</h1>
+
+          <P>If you would like to delete your account, please contact us at:</P>
+          <p><strong>mex@tennvolt.co</strong></p>
+          
+        <h2>Data that will be deleted:</h2>
+        <ul>
+            <li>Account information</li>
+            <li>User-generated content</li>
+            <li>Personal data</li> 
+        </ul>
+
+        <h2>Proccesing time:</h2>
+        <p> Your request will be processed within 7 to 30 days.</p>
+        </div>
+
+        <div id="es" style="display:none;">
+            <h1> Eliminar cuenta - TennVolt</h1>
+
+            <p> Si deseas Eliminar tu cuenta, por favor contáctanos en:</p>
+            <p><strong>mex@tennvolt.co</strong></p>
+
+            <h2>Datos que se eliminaran:</h2>
+            <ul>
+                <li>Informacion de la cuenta</li>
+                <li>Contenido generado por el usuario</li>
+                <li>Datos personales</li>
+            </ul>
+
+            <h2>Tiempo de procesimiento</h2>
+            <p> Su solicitud será procesada en un plazo de 7 a 30 días.</p>
+        </div>
+
+    <script>
+    function setLanguage(lang) {
+        document.getElementById('en').style.display = 'none';
+        document.getElementById('es').style.display = 'none';
+        document.getElementById(lang).style.display = 'block';
+}
+
+document.getElementById('btn-en').onclick = function() {
+    setLanguage('en');
+};
+
+document.getElementById( 'btn-es' ).onclick = function() {
+    setLanguage('es')
+}
+</script>
+</body>
+</html>
